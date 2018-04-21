@@ -24,18 +24,18 @@ We have only one domain object: item. Item has attributes name, color, category,
 3. 	Can edit and update his/her user information;
 4.	Can view his/her sale history;
 ## An Anonymous user
-1.	Can view all posted items, but has to login or register to add items to cart
+	Can view all posted items, but has to login or register to add items to cart
 
 # User Relation to Other Users
 ## An Admin user 
 1.	Can create users of buyer and seller;
 2.	Can update or delete users;
 ## A Buyer user
-1. 	Can view and buy listed items posted by sellers. Items bought by this buyer can be found in his/her order history.
+	Can view and buy listed items posted by sellers. Items bought by this buyer can be found in his/her order history.
 ## A Seller user 
-1. 	Can post, edit and update items he/she wants to sell. Items sold by this seller can be found in his/her sale history;
+	Can post, edit and update items he/she wants to sell. Items sold by this seller can be found in his/her sale history;
 ## An Anonymous user
-1. 	Can view all posted items, but has to login or register to add items to cart.
+	Can view all posted items, but has to login or register to add items to cart.
 
 # User Relation to Domain Objects
 ## An item object
