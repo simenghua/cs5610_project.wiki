@@ -14,22 +14,22 @@ An Admin user
 2. 	Can update or delete users;
 3. 	Can view all posted items;
 A Buyer user
-1)	Can browse all listed items;
-2)	Can add items to cart and check out;
-3)	Can edit and update his/her user information;
-4)	Can view his/her order history;
+1. 	Can browse all listed items;
+2. 	Can add items to cart and check out;
+3. 	Can edit and update his/her user information;
+4. 	Can view his/her order history;
 A Seller user 
-1)	Can browse all listed items, but cannot add items to cart or check out;
-2)	Can view all items he/she posted;
-3)	Can edit and update his/her user information;
-4)	Can view his/her sale history;
+1. 	Can browse all listed items, but cannot add items to cart or check out;
+2. 	Can view all items he/she posted;
+3. 	Can edit and update his/her user information;
+4.	Can view his/her sale history;
 An Anonymous user
-1)	Can view all posted items, but has to login or register to add items to cart
+1.	Can view all posted items, but has to login or register to add items to cart
 
 # User Relation to Other Users
 An Admin user 
-1)	Can create users of buyer and seller;
-2)	Can update or delete users;
+1.	Can create users of buyer and seller;
+2.	Can update or delete users;
 A Buyer user
 1)	Can view and buy listed items posted by sellers. Items bought by this buyer can be found in his/her order history.
 A Seller user 
