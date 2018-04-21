@@ -1,6 +1,5 @@
 # Project Description
-Project Name: Supreme/n
-Team Member: Jiawei Zhang, Yujun Mao, Simeng Hua
+Project Name: Supreme  Team Member: Jiawei Zhang, Yujun Mao, Simeng Hua
 
 # Problem Statement and Proposed Solution
 Supreme is a famous street brand and becomes more and more popular nowadays. All the Supreme items are limited in quantity and they are usually sold out online in several seconds. Most of Supreme items have great resale value. Many people want to resell their Supreme items to make some money and many other Supreme fans want to buy Supreme items even their prices are higher than retail prices. People are using websites such as eBay.com to handle the transaction. However, there is no resale platform specifically for Supreme in the market. In our project, we solved this problem by making a transaction platform specifically for Supreme. Sellers can list their Supreme items by adding item details including name, size, color, image, price, and category. Buyers can browse all the listing and buy them.  This website was created for Supreme fans.
