@@ -10,9 +10,9 @@ We have only one domain object: item. Item has attributes name, color, category,
 
 # User Goals 
 An Admin user 
-1)	Can create users of buyer and seller;
-2)	Can update or delete users;
-3)	Can view all posted items;
+1.	Can create users of buyer and seller;
+2. 	Can update or delete users;
+3. 	Can view all posted items;
 A Buyer user
 1)	Can browse all listed items;
 2)	Can add items to cart and check out;
