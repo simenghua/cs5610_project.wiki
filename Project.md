@@ -1,14 +1,46 @@
-Project Description (300-500)
+# Problem statement and proposed solution
+Supreme is a famous street brand and becomes more and more popular nowadays. All the Supreme items are limited in quantity and they are usually sold out online in several seconds. Most of Supreme items have great resale value. Many people want to resell their Supreme items to make some money and many other Supreme fans want to buy Supreme items even their prices are higher than retail prices. People are using websites such as eBay.com to handle the transaction. However, there is no resale platform specifically for Supreme in the market. In our project, we solved this problem by making a transaction platform specifically for Supreme. Sellers can list their Supreme items by adding item details including name, size, color, image, price, and category. Buyers can browse all the listing and buy them.  This website was created for Supreme fans.
 
-Problem Statement
+# Domain Object and Relation to Human User
+We have only one domain object: item. Item has attributes name, color, category, size, URL of its picture, price, buyer, and seller. For each item, its category can only be one of jacket, shirt, top, sweatshirt, pants, hat, bag, skate, accessory; its size can only be one of no size, small, medium, large, extra large. Both item’s buyer and seller are user objects, which are referred by their user id. An item object
+1)	Can be created, updated or deleted by a Seller user;
+2)	Can be added to cart and checked out by a Buyer user;
+3)	Can be deleted by an Admin user;
+4)	Can only be viewed by an Anonymous user.
 
-Solution
+# User Goals 
+An Admin user 
+1)	Can create users of buyer and seller;
+2)	Can update or delete users;
+3)	Can view all posted items;
+A Buyer user
+1)	Can browse all listed items;
+2)	Can add items to cart and check out;
+3)	Can edit and update his/her user information;
+4)	Can view his/her order history;
+A Seller user 
+1)	Can browse all listed items, but cannot add items to cart or check out;
+2)	Can view all items he/she posted;
+3)	Can edit and update his/her user information;
+4)	Can view his/her sale history;
+An Anonymous user
+1)	Can view all posted items, but has to login or register to add items to cart
 
+# User Relation to Other Users
+An Admin user 
+1)	Can create users of buyer and seller;
+2)	Can update or delete users;
+A Buyer user
+1)	Can view and buy listed items posted by sellers. Items bought by this buyer can be found in his/her order history.
+A Seller user 
+1)	Can post, edit and update items he/she wants to sell. Items sold by this seller can be found in his/her sale history;
+An Anonymous user
+2)	Can view all posted items, but has to login or register to add items to cart.
 
-Domain Objects and Potential Human Users
-h.	For each human user, list goals the user could accomplish using your Website
-i.	For each human user, list relations with other users
-j.	For each human user, list relations with domain objects
-k.	For each domain object, list relations with other domain objects
-
+# User Relation to Domain Objects
+An item object
+1)	Can be created, updated or deleted by a Seller user;
+2)	Can be added to cart and checked out by a Buyer user;
+3)	Can be deleted by an Admin user;
+4)	Can only be viewed by an Anonymous user.
 
