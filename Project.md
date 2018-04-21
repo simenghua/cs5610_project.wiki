@@ -3,10 +3,10 @@ Supreme is a famous street brand and becomes more and more popular nowadays. All
 
 # Domain Object and Relation to Human User
 We have only one domain object: item. Item has attributes name, color, category, size, URL of its picture, price, buyer, and seller. For each item, its category can only be one of jacket, shirt, top, sweatshirt, pants, hat, bag, skate, accessory; its size can only be one of no size, small, medium, large, extra large. Both item’s buyer and seller are user objects, which are referred by their user id. An item object
-1)	Can be created, updated or deleted by a Seller user;
-2)	Can be added to cart and checked out by a Buyer user;
-3)	Can be deleted by an Admin user;
-4)	Can only be viewed by an Anonymous user.
+1. 	Can be created, updated or deleted by a Seller user;
+2. 	Can be added to cart and checked out by a Buyer user;
+3. 	Can be deleted by an Admin user;
+4. 	Can only be viewed by an Anonymous user.
 
 # User Goals 
 An Admin user 
