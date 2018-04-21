@@ -1,5 +1,5 @@
 # Project Description
-Project Name: Supreme
+Project Name: Supreme/n
 Team Member: Jiawei Zhang, Yujun Mao, Simeng Hua
 
 # Problem Statement and Proposed Solution
