@@ -11,14 +11,14 @@ We have only one domain object: item. Item has attributes name, color, category,
 2. 	Can be added to cart and checked out by a Buyer user;
 3. 	Can be deleted by an Admin user;
 4. 	Can only be viewed by an Anonymous user;
-5.      Can be searched by name and category by any user types.
+5. Can be searched by name and category by any user types.
 
 # User Goals 
 ## An Admin user 
 1.	Can create users of buyer and seller;
 2. 	Can update or delete users;
 3. 	Can search and view all listing items;
-4.      Can delete listing items;
+4. Can delete listing items;
 ## A Buyer user
 1. 	Can browse all listed items;
 2. 	Can search and buy items;
