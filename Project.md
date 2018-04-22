@@ -47,7 +47,7 @@ We have only one domain object: item. Item has attributes name, color, category,
 ## An Admin user
 1. Can search and view any listing items by name or category
 2. Can delete any items
-## A buyer user
+## A Buyer user
 1. Can search and view any listing items by name or category
 2. Can add items to cart and check out
 3. Can review items he/she bought
@@ -56,7 +56,7 @@ We have only one domain object: item. Item has attributes name, color, category,
 2. Can post an item he/she wants to sell
 3. Can edit and update his/her posted items
 4. Can review items he/she sold
-## A Anonymous user
+## An Anonymous user
 1. Can search and view any listing items by name or category
 2. Cannot add items to cart unless he/she logins as an existing user or registers as a new user
 
