@@ -14,49 +14,49 @@ We have only one domain object: item. Item has attributes name, color, category,
 5. Can be searched by name and category by any user types.
 
 # User Goals 
-## i.An Admin user 
+## i. An Admin user 
 1.	Can create users of buyer and seller;
 2. 	Can update or delete users;
 3. 	Can search and view all listing items;
 4. Can delete listing items;
-## ii.A Buyer user
+## ii. A Buyer user
 1. 	Can browse all listed items;
 2. 	Can search and buy items;
 3. 	Can edit and update his/her user information;
 4. 	Can view his/her order history;
-## iii.A Seller user 
+## iii. A Seller user 
 1. 	Can search and browse all listed items, but cannot add items to cart or check out;
 2. 	Can view all items he/she posted;
 3. 	Can edit and update his/her user information;
 4.	Can view his/her sale history;
-## iv.An Anonymous user
+## iv. An Anonymous user
 1. Can search and view all listing items, but has to login or register to add items to cart
 
 # User Relation to Other Users
-## i.An Admin user 
+## i. An Admin user 
 1.	Can create users of buyer and seller;
 2.	Can update or delete users;
-## ii.A Buyer user
+## ii. A Buyer user
 1. Can view and buy listed items posted by sellers. Items bought by this buyer can be found in his/her order history.
-## iii.A Seller user 
+## iii. A Seller user 
 1. Can post, edit and update items he/she wants to sell. Items sold by this seller can be found in his/her sale history;
-## iv.An Anonymous user
+## iv. An Anonymous user
 1. Can view all listing items, but has to login or register to add items to cart.
 
 # User Relation to Domain Objects
-## i.An Admin user
+## i. An Admin user
 1. Can search and view any listing items by name or category
 2. Can delete any items
-## ii.A Buyer user
+## ii. A Buyer user
 1. Can search and view any listing items by name or category
 2. Can add items to cart and check out
 3. Can review items he/she bought
-## iii.A Seller user 
+## iii. A Seller user 
 1. Can search and view any listing items by name or category
 2. Can post an item he/she wants to sell
 3. Can edit and update his/her posted items
 4. Can review items he/she sold
-## iv.An Anonymous user
+## iv. An Anonymous user
 1. Can search and view any listing items by name or category
 2. Cannot add items to cart unless he/she logins as an existing user or registers as a new user
 
